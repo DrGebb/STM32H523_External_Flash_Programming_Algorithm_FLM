@@ -1,0 +1,8 @@
+Checks: >
+  -*,
+  bugprone-*,
+  clang-analyzer-*,
+  misc-redundant-expression,
+  readability-misleading-indentation,
+  -bugprone-easily-swappable-parameters
+WarningsAsErrors: ''
