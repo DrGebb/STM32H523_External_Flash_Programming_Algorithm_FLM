@@ -1,3 +1,8 @@
+/*
+ * Based on the Arm CMSIS flash programming algorithm template (FlashDev.c).
+ * Modified by DrGebb, 2026: device description for W25Q32 (4 MB, 0x90000000).
+ * This is an altered version, not the original Arm software.
+ */
 #include "FlashOS.h"
 
 #ifdef FLASH_MEM
