@@ -1,3 +1,11 @@
+/***********************************************************************/
+/*  This file is part of the ARM Toolchain package                     */
+/*  Copyright (c) 2011 Keil - An ARM Company. All rights reserved.     */
+/***********************************************************************/
+/*                                                                     */
+/*  FlashDev.c:  Device Description for ST STM32h7xx Flash             */
+/*                                                                     */
+/***********************************************************************/
 /*
  * Based on the Arm CMSIS flash programming algorithm template (FlashDev.c).
  * Modified by DrGebb, 2026: device description for W25Q32 (4 MB, 0x90000000).
