@@ -114,3 +114,27 @@ From the `fromelf` ELF report (`Debug` build):
 | **`DevDscr`** | `FlashDevice` descriptor table (`FlashDev.o`) | **4256 bytes** |
 
 Verified on hardware with `pyOCD` (CMSIS-DAP, SWD @ 10 MHz): flashing a combined `.hex` image spanning internal Flash (`0x08000000`) and external `W25Q32` (`0x90000000`) succeeded at **11.35 kB/s** (4 sectors erased, 23 pages programmed), with runtime readback verification confirming **0 mismatches**.
+
+## License
+
+Copyright (c) 2026 DrGebb
+
+My original code and documentation in this repository (the W25Q32 / OCTOSPI1 flash algorithm, build configuration and this README) are released under the **MIT License**, see [LICENSE](LICENSE).
+
+### Third-party files
+
+These files are not relicensed under MIT:
+
+| File | Origin | License |
+|---|---|---|
+| `flash_flm/FlashOS.h` | Arm | Permissive, see the file header |
+| `flash_flm/stm32h5xx.h`, `stm32h523xx.h` | STMicroelectronics | Apache-2.0 |
+| `flash_flm/Target.lin` | `Keil::STM32H5xx_DFP` flash algorithm template | See the pack license |
+
+CMSIS Packs are not included and are downloaded at build time under their own licenses.
+
+### Toolchain notice
+
+Built with Keil MDK v6 (CMSIS-Toolbox, Arm Compiler for Embedded 6.24) under the MDK-Community (non-commercial) license. Commercial use of the Arm tools requires a paid license (MDK Essential / Professional), see [Keil MDK](https://www.keil.arm.com/keil-mdk).
+
+No prebuilt `.FLM` or firmware is distributed. This notice covers the build tools only.
